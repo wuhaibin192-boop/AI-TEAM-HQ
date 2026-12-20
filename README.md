@@ -1,2 +1,2 @@
-# -AI-TEAM-HQ
+# AI-TEAM-HQ
 Personal AI Business Headquarters
